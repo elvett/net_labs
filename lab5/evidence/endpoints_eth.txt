@@ -1,0 +1,16 @@
+================================================================================
+Ethernet Endpoints
+Filter:<No Filter>
+                       | Packets | |  Bytes  | | Tx Packets | | Tx Bytes | | Rx Packets | | Rx Bytes |
+02:47:c4:7e:6e:8e           88416   5 006 kB       4981      378 kB           83435      4 627 kB  
+02:d4:b2:5e:18:63           80888   4 382 kB      79228      4 283 kB        1660      99 kB       
+MS-NLB-PhysServer-15_75:f4:be:e1         2350   144 kB           1302      87 kB             1048      56 kB       
+02:8f:9e:bc:3a:3d            1220   108 kB            714      59 kB              506      48 kB       
+MS-NLB-PhysServer-05_ee:96:7b:09         1003   89 kB             571      48 kB              432      41 kB       
+02:62:e9:6a:35:2a             994   88 kB             575      48 kB              419      40 kB       
+02:5d:ac:8d:7a:9c             968   86 kB             551      46 kB              417      40 kB       
+MS-NLB-PhysServer-32_1c:e6:6e:27:48          952   84 kB             560      46 kB              392      37 kB       
+MS-NLB-PhysServer-32_08:57:7e:dd:49          948   84 kB             544      45 kB              404      38 kB       
+Broadcast                     335   14 kB               0      0 bytes            335      14 kB       
+02:4c:29:bd:6b:79             214   18 kB             118      9 694 bytes         96      8 386 bytes 
+================================================================================

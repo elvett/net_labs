@@ -1,0 +1,124 @@
+Всього сповіщень: 304, сигнатур: 41
+    81  2400004  ET DROP Spamhaus DROP Listed Traffic Inbound group 5
+        src: 81 унік.  dst: 10.46.224.11:80 (81)
+        2026-11-03T09:06:58.445836+0000 .. 2026-11-03T09:07:44.206576+0000
+    28  2400030  ET DROP Spamhaus DROP Listed Traffic Inbound group 31
+        src: 28 унік.  dst: 10.46.224.11:80 (28)
+        2026-11-03T09:06:58.869689+0000 .. 2026-11-03T09:07:43.362018+0000
+    21  2400028  ET DROP Spamhaus DROP Listed Traffic Inbound group 29
+        src: 21 унік.  dst: 10.46.224.11:80 (21)
+        2026-11-03T09:06:59.312406+0000 .. 2026-11-03T09:07:41.908814+0000
+    16  2400026  ET DROP Spamhaus DROP Listed Traffic Inbound group 27
+        src: 16 унік.  dst: 10.46.224.11:80 (16)
+        2026-11-03T09:06:58.048738+0000 .. 2026-11-03T09:07:37.201403+0000
+    16  2400032  ET DROP Spamhaus DROP Listed Traffic Inbound group 33
+        src: 16 унік.  dst: 10.46.224.11:80 (16)
+        2026-11-03T09:06:58.551672+0000 .. 2026-11-03T09:07:42.407786+0000
+    15  2400034  ET DROP Spamhaus DROP Listed Traffic Inbound group 35
+        src: 15 унік.  dst: 10.46.224.11:80 (15)
+        2026-11-03T09:06:58.737472+0000 .. 2026-11-03T09:07:41.321498+0000
+    15  2400033  ET DROP Spamhaus DROP Listed Traffic Inbound group 34
+        src: 15 унік.  dst: 10.46.224.11:80 (15)
+        2026-11-03T09:07:01.438823+0000 .. 2026-11-03T09:07:38.711299+0000
+    11  2400008  ET DROP Spamhaus DROP Listed Traffic Inbound group 9
+        src: 11 унік.  dst: 10.46.224.11:80 (11)
+        2026-11-03T09:06:58.595613+0000 .. 2026-11-03T09:07:40.639009+0000
+    10  2400027  ET DROP Spamhaus DROP Listed Traffic Inbound group 28
+        src: 10 унік.  dst: 10.46.224.11:80 (10)
+        2026-11-03T09:07:04.025816+0000 .. 2026-11-03T09:07:42.320579+0000
+     9  2400031  ET DROP Spamhaus DROP Listed Traffic Inbound group 32
+        src: 9 унік.  dst: 10.46.224.11:80 (9)
+        2026-11-03T09:06:58.482813+0000 .. 2026-11-03T09:07:43.115476+0000
+     9  2400046  ET DROP Spamhaus DROP Listed Traffic Inbound group 47
+        src: 9 унік.  dst: 10.46.224.11:80 (9)
+        2026-11-03T09:07:01.605515+0000 .. 2026-11-03T09:07:37.646740+0000
+     8  2400068  ET DROP Spamhaus DROP Listed Traffic Inbound group 69
+        src: 8 унік.  dst: 10.46.224.11:80 (8)
+        2026-11-03T09:06:57.988234+0000 .. 2026-11-03T09:07:43.227970+0000
+     6  2400029  ET DROP Spamhaus DROP Listed Traffic Inbound group 30
+        src: 6 унік.  dst: 10.46.224.11:80 (6)
+        2026-11-03T09:06:58.874799+0000 .. 2026-11-03T09:07:41.346669+0000
+     5  2400036  ET DROP Spamhaus DROP Listed Traffic Inbound group 37
+        src: 5 унік.  dst: 10.46.224.11:80 (5)
+        2026-11-03T09:06:58.294183+0000 .. 2026-11-03T09:07:21.087694+0000
+     5  2400019  ET DROP Spamhaus DROP Listed Traffic Inbound group 20
+        src: 5 унік.  dst: 10.46.224.11:80 (5)
+        2026-11-03T09:07:09.287300+0000 .. 2026-11-03T09:07:41.855150+0000
+     5  2400056  ET DROP Spamhaus DROP Listed Traffic Inbound group 57
+        src: 5 унік.  dst: 10.46.224.11:80 (5)
+        2026-11-03T09:07:28.065730+0000 .. 2026-11-03T09:07:33.996864+0000
+     4  2400024  ET DROP Spamhaus DROP Listed Traffic Inbound group 25
+        src: 4 унік.  dst: 10.46.224.11:80 (4)
+        2026-11-03T09:07:05.102217+0000 .. 2026-11-03T09:07:39.921629+0000
+     4  2400018  ET DROP Spamhaus DROP Listed Traffic Inbound group 19
+        src: 4 унік.  dst: 10.46.224.11:80 (4)
+        2026-11-03T09:07:30.905607+0000 .. 2026-11-03T09:07:39.027294+0000
+     3  2400050  ET DROP Spamhaus DROP Listed Traffic Inbound group 51
+        src: 3 унік.  dst: 10.46.224.11:80 (3)
+        2026-11-03T09:07:02.158032+0000 .. 2026-11-03T09:07:11.088036+0000
+     3  2400051  ET DROP Spamhaus DROP Listed Traffic Inbound group 52
+        src: 3 унік.  dst: 10.46.224.11:80 (3)
+        2026-11-03T09:07:02.580528+0000 .. 2026-11-03T09:07:43.924016+0000
+     3  2400066  ET DROP Spamhaus DROP Listed Traffic Inbound group 67
+        src: 3 унік.  dst: 10.46.224.11:80 (3)
+        2026-11-03T09:07:04.257038+0000 .. 2026-11-03T09:07:33.757915+0000
+     3  2400055  ET DROP Spamhaus DROP Listed Traffic Inbound group 56
+        src: 3 унік.  dst: 10.46.224.11:80 (3)
+        2026-11-03T09:07:11.010388+0000 .. 2026-11-03T09:07:14.162322+0000
+     2  2400037  ET DROP Spamhaus DROP Listed Traffic Inbound group 38
+        src: 2 унік.  dst: 10.46.224.11:80 (2)
+        2026-11-03T09:07:02.334358+0000 .. 2026-11-03T09:07:34.999547+0000
+     2  2400002  ET DROP Spamhaus DROP Listed Traffic Inbound group 3
+        src: 2 унік.  dst: 10.46.224.11:80 (2)
+        2026-11-03T09:07:12.927308+0000 .. 2026-11-03T09:07:18.326319+0000
+     2  2400003  ET DROP Spamhaus DROP Listed Traffic Inbound group 4
+        src: 2 унік.  dst: 10.46.224.11:80 (2)
+        2026-11-03T09:07:18.625284+0000 .. 2026-11-03T09:07:34.599515+0000
+     2  2400041  ET DROP Spamhaus DROP Listed Traffic Inbound group 42
+        src: 2 унік.  dst: 10.46.224.11:80 (2)
+        2026-11-03T09:07:27.349092+0000 .. 2026-11-03T09:07:39.887521+0000
+     2  2400067  ET DROP Spamhaus DROP Listed Traffic Inbound group 68
+        src: 2 унік.  dst: 10.46.224.11:80 (2)
+        2026-11-03T09:07:36.368843+0000 .. 2026-11-03T09:07:42.671408+0000
+     1  2400054  ET DROP Spamhaus DROP Listed Traffic Inbound group 55
+        src: 1 унік.  dst: 10.46.224.11:80 (1)
+        2026-11-03T09:07:03.826780+0000 .. 2026-11-03T09:07:03.826780+0000
+     1  2400035  ET DROP Spamhaus DROP Listed Traffic Inbound group 36
+        src: 1 унік.  dst: 10.46.224.11:80 (1)
+        2026-11-03T09:07:04.274675+0000 .. 2026-11-03T09:07:04.274675+0000
+     1  2400015  ET DROP Spamhaus DROP Listed Traffic Inbound group 16
+        src: 1 унік.  dst: 10.46.224.11:80 (1)
+        2026-11-03T09:07:06.245027+0000 .. 2026-11-03T09:07:06.245027+0000
+     1  2400017  ET DROP Spamhaus DROP Listed Traffic Inbound group 18
+        src: 1 унік.  dst: 10.46.224.11:80 (1)
+        2026-11-03T09:07:08.608634+0000 .. 2026-11-03T09:07:08.608634+0000
+     1  2400025  ET DROP Spamhaus DROP Listed Traffic Inbound group 26
+        src: 1 унік.  dst: 10.46.224.11:80 (1)
+        2026-11-03T09:07:10.871352+0000 .. 2026-11-03T09:07:10.871352+0000
+     1  2400048  ET DROP Spamhaus DROP Listed Traffic Inbound group 49
+        src: 1 унік.  dst: 10.46.224.11:80 (1)
+        2026-11-03T09:07:16.423182+0000 .. 2026-11-03T09:07:16.423182+0000
+     1  2400044  ET DROP Spamhaus DROP Listed Traffic Inbound group 45
+        src: 1 унік.  dst: 10.46.224.11:80 (1)
+        2026-11-03T09:07:18.684234+0000 .. 2026-11-03T09:07:18.684234+0000
+     1  2400065  ET DROP Spamhaus DROP Listed Traffic Inbound group 66
+        src: 1 унік.  dst: 10.46.224.11:80 (1)
+        2026-11-03T09:07:23.148545+0000 .. 2026-11-03T09:07:23.148545+0000
+     1  2400042  ET DROP Spamhaus DROP Listed Traffic Inbound group 43
+        src: 1 унік.  dst: 10.46.224.11:80 (1)
+        2026-11-03T09:07:25.946726+0000 .. 2026-11-03T09:07:25.946726+0000
+     1  2400057  ET DROP Spamhaus DROP Listed Traffic Inbound group 58
+        src: 1 унік.  dst: 10.46.224.11:80 (1)
+        2026-11-03T09:07:26.036095+0000 .. 2026-11-03T09:07:26.036095+0000
+     1  2400059  ET DROP Spamhaus DROP Listed Traffic Inbound group 60
+        src: 1 унік.  dst: 10.46.224.11:80 (1)
+        2026-11-03T09:07:28.663923+0000 .. 2026-11-03T09:07:28.663923+0000
+     1  2400010  ET DROP Spamhaus DROP Listed Traffic Inbound group 11
+        src: 1 унік.  dst: 10.46.224.11:80 (1)
+        2026-11-03T09:07:36.087361+0000 .. 2026-11-03T09:07:36.087361+0000
+     1  2400006  ET DROP Spamhaus DROP Listed Traffic Inbound group 7
+        src: 1 унік.  dst: 10.46.224.11:80 (1)
+        2026-11-03T09:07:38.929018+0000 .. 2026-11-03T09:07:38.929018+0000
+     1  2400023  ET DROP Spamhaus DROP Listed Traffic Inbound group 24
+        src: 1 унік.  dst: 10.46.224.11:80 (1)
+        2026-11-03T09:07:42.121562+0000 .. 2026-11-03T09:07:42.121562+0000

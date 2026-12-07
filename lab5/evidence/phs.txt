@@ -1,0 +1,17 @@
+
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+frame                                    frames:89144 bytes:5053452
+  eth                                    frames:89144 bytes:5053452
+    arp                                  frames:426 bytes:17892
+    ip                                   frames:88718 bytes:5035560
+      udp                                frames:270 bytes:24560
+        dns                              frames:184 bytes:16820
+        ntp                              frames:86 bytes:7740
+      tcp                                frames:88430 bytes:5010244
+        http                             frames:1204 bytes:247592
+          json                           frames:602 bytes:130341
+      icmp                               frames:18 bytes:756
+===================================================================

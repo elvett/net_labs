@@ -1,0 +1,1 @@
+Info: detect: 53596 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47564 inspect application layer, 109 are decoder event only
